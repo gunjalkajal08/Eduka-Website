@@ -1,0 +1,157 @@
+:root {
+  --theme-green: #116e63;
+  --theme-green-dark: #0c554c;
+  --theme-orange: #fda31b;
+  --theme-orange-hover: #e8900d;
+  --color-dark: #19232b;
+  --color-navy: #0e2a46;
+  --body-text: #757f95;
+  --light-bg: #f2f6f7;
+  --quote-bg: #eaf2f1;
+  --white: #ffffff;
+  --border-color: #e6ebe9;
+  --shadow-card: 0 10px 40px rgba(17, 110, 99, 0.08);
+  --shadow-soft: 0 4px 24px rgba(0, 0, 0, 0.06);
+  --font-heading: 'Yantramanav', 'Inter', sans-serif;
+  --font-body: 'Roboto', 'Inter', sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--body-text);
+  background-color: var(--white);
+  line-height: 1.65;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  color: var(--color-dark);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.25s ease, background-color 0.25s ease, transform 0.25s ease;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+.container {
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Signature Eduka asymmetric leaf button */
+.theme-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: var(--theme-orange);
+  color: var(--white);
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  padding: 13px 26px;
+  border-radius: 50px 50px 50px 0;
+  box-shadow: 0 8px 20px rgba(253, 163, 27, 0.25);
+  transition: background-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.theme-btn:hover {
+  background-color: var(--theme-green);
+  color: var(--white);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(17, 110, 99, 0.28);
+}
+
+.theme-btn-white {
+  background-color: var(--white);
+  color: var(--color-dark);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.theme-btn-white:hover {
+  background-color: var(--theme-orange);
+  color: var(--white);
+}
+
+/* Section Tagline */
+.site-title-tagline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-heading);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--theme-orange);
+  border-bottom: 2px solid var(--theme-orange);
+  padding-bottom: 4px;
+  margin-bottom: 14px;
+}
+
+.site-heading {
+  font-size: 42px;
+  font-weight: 800;
+  color: var(--color-dark);
+  line-height: 1.18;
+  margin-bottom: 16px;
+}
+
+.site-heading span {
+  color: var(--theme-orange);
+}
+
+@media (max-width: 991px) {
+  .site-heading {
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 575px) {
+  .site-heading {
+    font-size: 28px;
+  }
+}
